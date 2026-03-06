@@ -39,4 +39,4 @@ After a ticket is resolved, clients can provide feedback. This dashboard shows a
 Technology	Description
 Python	Backend using Flask
 HTML/CSS	Frontend styling
-JSON	Ticket data storage
+JSON	Ticket data storage.
