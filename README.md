@@ -29,7 +29,7 @@ A simple, efficient Helpdesk Ticketing System built with Flask, HTML/CSS, and JS
 
 ```bash
 # 1. Clone the repository
-https://github.com/DharanikaranS/helpdesk.git
+https://github.com/dhaya-In/helpdesk.git
 cd helpdesk
 
 #2.Install dependencies
